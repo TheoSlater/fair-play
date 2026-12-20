@@ -1,0 +1,456 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "sonner/dist/styles.css";
+@import "@fontsource-variable/instrument-sans";
+
+:root {
+  --pulse-dur: 1000ms;
+  --pulse-count: 1;
+  --pulse-min: 0.58;
+  --reveal-dur: 480ms;
+  --reveal-blur: 7px;
+  --reveal-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.t-skel { position: relative; }
+.t-skel-skeleton,
+.t-skel-content {
+  transition: opacity var(--reveal-dur) var(--reveal-ease), filter var(--reveal-dur) var(--reveal-ease);
+}
+.t-skel-skeleton { opacity: 1; filter: blur(0); }
+.t-skel-content { opacity: 0; filter: blur(var(--reveal-blur)); }
+.t-skel.is-revealed .t-skel-skeleton { opacity: 0; filter: blur(var(--reveal-blur)); }
+.t-skel.is-revealed .t-skel-content { opacity: 1; filter: blur(0); }
+.t-skel-skeleton.is-pulsing > * { animation: t-skel-pulse var(--pulse-dur) ease-in-out var(--pulse-count); }
+@keyframes t-skel-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: var(--pulse-min); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .t-skel-skeleton, .t-skel-content { transition: none !important; }
+  .t-skel-skeleton.is-pulsing > * { animation: none !important; }
+}
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+    --background: oklch(1 0 0);
+    --foreground: oklch(0.145 0 0);
+    --card: oklch(1 0 0);
+    --card-foreground: oklch(0.145 0 0);
+    --popover: oklch(1 0 0);
+    --popover-foreground: oklch(0.145 0 0);
+    --primary: oklch(0.205 0 0);
+    --primary-foreground: oklch(0.985 0 0);
+    --secondary: oklch(0.97 0 0);
+    --secondary-foreground: oklch(0.205 0 0);
+    --muted: oklch(0.97 0 0);
+    --muted-foreground: oklch(0.556 0 0);
+    --accent: oklch(0.97 0 0);
+    --accent-foreground: oklch(0.205 0 0);
+    --destructive: oklch(0.577 0.245 27.325);
+    --border: oklch(0.922 0 0);
+    --input: oklch(0.922 0 0);
+    --ring: oklch(0.708 0 0);
+    --chart-1: oklch(0.87 0 0);
+    --chart-2: oklch(0.556 0 0);
+    --chart-3: oklch(0.439 0 0);
+    --chart-4: oklch(0.371 0 0);
+    --chart-5: oklch(0.269 0 0);
+    --radius: 0.875rem;
+    --sidebar: oklch(0.985 0 0);
+    --sidebar-foreground: oklch(0.145 0 0);
+    --sidebar-primary: oklch(0.205 0 0);
+    --sidebar-primary-foreground: oklch(0.985 0 0);
+    --sidebar-accent: oklch(0.97 0 0);
+    --sidebar-accent-foreground: oklch(0.205 0 0);
+    --sidebar-border: oklch(0.922 0 0);
+    --sidebar-ring: oklch(0.708 0 0);
+}
+
+.dark {
+    --background: oklch(0.145 0 0);
+    --foreground: oklch(0.985 0 0);
+    --card: oklch(0.205 0 0);
+    --card-foreground: oklch(0.985 0 0);
+    --popover: oklch(0.205 0 0);
+    --popover-foreground: oklch(0.985 0 0);
+    --primary: oklch(0.922 0 0);
+    --primary-foreground: oklch(0.205 0 0);
+    --secondary: oklch(0.269 0 0);
+    --secondary-foreground: oklch(0.985 0 0);
+    --muted: oklch(0.269 0 0);
+    --muted-foreground: oklch(0.708 0 0);
+    --accent: oklch(0.269 0 0);
+    --accent-foreground: oklch(0.985 0 0);
+    --destructive: oklch(0.704 0.191 22.216);
+    --border: oklch(1 0 0 / 10%);
+    --input: oklch(1 0 0 / 15%);
+    --ring: oklch(0.556 0 0);
+    --chart-1: oklch(0.87 0 0);
+    --chart-2: oklch(0.556 0 0);
+    --chart-3: oklch(0.439 0 0);
+    --chart-4: oklch(0.371 0 0);
+    --chart-5: oklch(0.269 0 0);
+    --sidebar: oklch(0.205 0 0);
+    --sidebar-foreground: oklch(0.985 0 0);
+    --sidebar-primary: oklch(0.488 0.243 264.376);
+    --sidebar-primary-foreground: oklch(0.985 0 0);
+    --sidebar-accent: oklch(0.269 0 0);
+    --sidebar-accent-foreground: oklch(0.985 0 0);
+    --sidebar-border: oklch(1 0 0 / 10%);
+    --sidebar-ring: oklch(0.556 0 0);
+}
+
+@theme inline {
+    --font-sans: 'Instrument Sans Variable', sans-serif;
+    /* Headings keep Fair Play's original display face (by request), in place of the preset's Merriweather. */
+    --font-heading: "Iowan Old Style", "Charter", "Sitka Text", ui-serif, "Cambria", serif;
+    --color-sidebar-ring: var(--sidebar-ring);
+    --color-sidebar-border: var(--sidebar-border);
+    --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+    --color-sidebar-accent: var(--sidebar-accent);
+    --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+    --color-sidebar-primary: var(--sidebar-primary);
+    --color-sidebar-foreground: var(--sidebar-foreground);
+    --color-sidebar: var(--sidebar);
+    --color-chart-5: var(--chart-5);
+    --color-chart-4: var(--chart-4);
+    --color-chart-3: var(--chart-3);
+    --color-chart-2: var(--chart-2);
+    --color-chart-1: var(--chart-1);
+    --color-ring: var(--ring);
+    --color-input: var(--input);
+    --color-border: var(--border);
+    --color-destructive: var(--destructive);
+    --color-accent-foreground: var(--accent-foreground);
+    --color-accent: var(--accent);
+    --color-muted-foreground: var(--muted-foreground);
+    --color-muted: var(--muted);
+    --color-secondary-foreground: var(--secondary-foreground);
+    --color-secondary: var(--secondary);
+    --color-primary-foreground: var(--primary-foreground);
+    --color-primary: var(--primary);
+    --color-popover-foreground: var(--popover-foreground);
+    --color-popover: var(--popover);
+    --color-card-foreground: var(--card-foreground);
+    --color-card: var(--card);
+    --color-foreground: var(--foreground);
+    --color-background: var(--background);
+    --radius-sm: calc(var(--radius) * 0.6);
+    --radius-md: calc(var(--radius) * 0.8);
+    --radius-lg: var(--radius);
+    --radius-xl: calc(var(--radius) * 1.4);
+    --radius-2xl: calc(var(--radius) * 1.8);
+    --radius-3xl: calc(var(--radius) * 2.2);
+    --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+    }
+  body {
+    @apply bg-background text-foreground;
+    }
+  html {
+    @apply font-sans;
+    }
+}
+/* ------------------------------------------------------------------ Fair Play
+ * Everything below builds on the preset's tokens. The dark tokens are rewritten
+ * per track by lib/theme (artwork -> semantic tokens) as inline properties on
+ * <html>; registered as <color>, they tween over --theme-duration. */
+@theme inline {
+  --color-warning: var(--warning);
+  --ease-room: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-out-soft: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+:root {
+  --warning: oklch(0.86 0.1 85);
+  --theme-duration: 1400ms;
+  --bar-height: 4.5rem;
+  --tabbar-height: 4rem;
+}
+
+@layer base {
+  /* Grow the whole interface together from laptop to 4K: type, controls,
+     thumbnails and spacing retain their proportions. Browser zoom still applies. */
+  html { font-size: clamp(1rem, calc(0.625rem + 0.416667vw), 1.625rem); }
+  html, body, #root { height: 100%; }
+  body {
+    /* Instrument Sans is variable: a touch lighter than regular reads calmer on the dark room. */
+    font-weight: 360;
+    background: var(--background);
+    font-synthesis: none;
+    -webkit-tap-highlight-color: transparent;
+    overflow: hidden;
+  }
+  ::selection { background: var(--primary); color: var(--primary-foreground); }
+  /* Controls keep the default arrow (design guide); only links point. */
+  button:disabled { cursor: not-allowed; }
+}
+
+/* The room: two stacked layers of colour pools, crossfaded on opacity only. */
+.room { position: fixed; inset: 0; z-index: 0; overflow: hidden; background: var(--background); pointer-events: none; }
+.room-layer {
+  position: absolute; inset: 0; background: var(--amb-base); opacity: 0;
+  transition: opacity var(--theme-duration) var(--ease-room);
+}
+.room-layer[data-front] { opacity: 1; }
+.room-layer i { position: absolute; width: 90vmax; aspect-ratio: 1; border-radius: 50%; }
+.room-layer i:nth-child(1) { left: -22vmax; top: -26vmax; background: radial-gradient(closest-side in oklab, var(--amb-1), var(--amb-1-clear)); }
+.room-layer i:nth-child(2) { right: -40vmax; bottom: -46vmax; width: 100vmax; background: radial-gradient(closest-side in oklab, var(--amb-2), var(--amb-2-clear)); }
+.room-layer i:nth-child(3) { left: -6vmax; bottom: -58vmax; width: 80vmax; background: radial-gradient(closest-side in oklab, var(--amb-3), var(--amb-3-clear)); }
+.room-layer i:nth-child(4) { right: -22vmax; top: -48vmax; width: 76vmax; background: radial-gradient(closest-side in oklab, var(--amb-4), var(--amb-4-clear)); }
+/* A whisper of grain keeps the dark gradients from banding. */
+.room-grain {
+  position: absolute; inset: 0; opacity: 0.07; mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* A live backdrop plus the dealing cards makes interpolating inherited
+   colours across the document expensive. Keep the room's opacity crossfade. */
+:root:has([data-vibe-picker], [data-vibe-studio]) { --theme-token-duration: 0ms; }
+
+/* The studio's LED panel has no frame: it fades out into the room at its edges. */
+.studio-panel {
+  mask-image: linear-gradient(to right, transparent, #000 12%, #000 88%, transparent), linear-gradient(to bottom, transparent, #000 12%, #000 94%, transparent);
+  mask-composite: intersect;
+}
+
+.vibe-palette .room-layer { transition: none; }
+
+/* The stage sizes its title against its own height (container query units). */
+.stage { container: stage / size; }
+.now-title {
+  --title-base: clamp(2.6rem, 4.8cqw, 5rem);
+  --title-step: var(--title-base);
+  font-size: max(1.44rem, min(var(--title-step), 7.5cqh));
+  white-space: normal;
+}
+/* The one thing in the player that wraps: balanced, at most two lines. */
+.now-title-text {
+  /* Clamped text clips at the padding edge: give descenders (g, y, p) room, then take it back. */
+  padding-bottom: 0.14em; margin-bottom: -0.14em;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  overflow-wrap: break-word; text-wrap: balance;
+}
+.now-title[data-length="long"] { --title-step: calc(var(--title-base) * 0.82); max-width: 22ch; }
+.now-title[data-length="very-long"] { --title-step: calc(var(--title-base) * 0.65); max-width: 28ch; }
+@container stage (max-height: 36rem) {
+  .now-compact-gap { margin-top: 0.5rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --theme-duration: 0ms; }
+  .room-layer { transition-duration: 0ms; }
+}
+/* Settings › Motion › Reduce: the same, whatever the system says. */
+:root[data-motion="reduce"] { --theme-duration: 0ms; }
+:root[data-motion="reduce"] .room-layer { transition-duration: 0ms; }
+:root[data-motion="reduce"] .artwork-skeleton::after { animation: none; opacity: 0; }
+
+/* Cover skeleton: a soft band of light sweeping across, in the current theme's colours.
+ * Only transform animates; reduced motion gets a still card. */
+.artwork-skeleton { position: relative; overflow: hidden; }
+.artwork-skeleton::after {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(100deg, transparent 20%, color-mix(in oklch, var(--foreground) 7%, transparent) 50%, transparent 80%);
+  transform: translateX(-100%);
+  animation: artwork-shimmer 1.6s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+}
+@keyframes artwork-shimmer { to { transform: translateX(100%); } }
+@media (prefers-reduced-motion: reduce) { .artwork-skeleton::after { animation: none; opacity: 0; } }
+
+/* use squircle for poster where supported and fallback to normal if needed */
+.album-art-shape { border-radius: var(--radius-3xl); corner-shape: squircle; }
+
+/* The cover owns its dimensions. Text wrapping cannot stretch its square. */
+.stage-composition {
+  min-height: 100%; width: 100%; max-width: 104rem; margin-inline: auto;
+  display: flex; flex-direction: column; align-items: center; justify-content: safe center;
+  gap: clamp(1.5rem, 4cqh, 3rem); padding-block: 1rem;
+}
+.stage-cover { flex: none; width: min(100%, 50cqh, 40rem); aspect-ratio: 1; }
+.stage-details { width: 100%; max-width: 42rem; white-space: nowrap; }
+/* Everything in the player stays on one line and ends in an ellipsis. white-space is
+ * inherited; text-overflow isn't, so it is set on the player's text blocks. */
+.stage-details :where(p, dt, dd, li, h2, h3) { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+@container stage (min-aspect-ratio: 6/5) and (min-width: 42rem) {
+  .stage-composition {
+    /* The details cap at 42rem; centring the pair splits any spare width evenly. */
+    display: grid; grid-template-columns: min(42cqw, 68cqh, 46rem) minmax(0, 42rem);
+    align-items: center; align-content: safe center; justify-content: center;
+    column-gap: clamp(2rem, 4cqw, 4rem);
+  }
+  .stage-cover { width: 100%; justify-self: start; }
+}
+@media (max-width: 639px) {
+  .stage { padding-bottom: calc(var(--tabbar-height) + max(0.75rem, env(safe-area-inset-bottom)) + 1.5rem); }
+  .stage-cover { width: min(100%, 34cqh, 22rem); }
+  .stage-composition { gap: 1.25rem; }
+  .stage .now-title { font-size: clamp(1.4rem, 6cqw, 1.8rem); max-width: none; }
+  .stage .now-compact-gap { margin-top: 0.75rem; }
+}
+
+/* Vaul owns the transform. Keep positioning off transform/translate so dragging
+   and opening share the same coordinate system in both drawer directions. */
+.sheet-content[data-side="bottom"] { inset-inline: 0; bottom: 0; border-radius: 2rem 2rem 0 0; }
+.sheet-content[data-side="right"] { inset-block: 0; right: 0; width: min(26rem, 100%); }
+.sheet-content[data-side="left"] { inset-block: 0; left: 0; }
+.sheet-content[data-side="top"] { inset-inline: 0; top: 0; }
+.sheet-content[data-state="closed"], .sheet-overlay[data-state="closed"] { animation-duration: 250ms; }
+.sheet-content[data-instant] { animation-duration: 0ms; transition-duration: 0ms; }
+@media (prefers-reduced-motion: reduce) {
+  [data-vaul-drawer], [data-vaul-overlay] { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+/* The document never scrolls. Radix’s scrollbar-gap injection is unnecessary. */
+body[data-scroll-locked] { overflow: hidden !important; overscroll-behavior: contain; }
+
+/* Progress and controls share the metadata column's full measure. Volume grows
+   into the remaining room, or gets its own full-width row on narrow screens. */
+.playback-progress { width: 100%; }
+.playback-progress-pending { animation: playback-progress-sweep 1.2s ease-in-out infinite alternate; }
+@keyframes playback-progress-sweep {
+  from { transform: translateX(0); }
+  to { transform: translateX(300%); }
+}
+:root[data-motion="reduce"] .playback-progress-pending { animation: none; }
+@media (prefers-reduced-motion: reduce) {
+  .playback-progress-pending { animation: none; }
+}
+
+.player-controls {
+  display: flex; flex-wrap: wrap; align-items: center; width: 100%;
+  column-gap: clamp(1.25rem, 3cqw, 3rem); row-gap: 1.25rem;
+}
+.transport-stack { flex: 0 0 auto; }
+.player-controls .volume-control { flex: 1 1 12rem; min-width: 0; max-width: none; }
+
+/* A quiet playback indicator, independent of the audio signal. */
+.now-state { display: flex; align-items: center; gap: 0.55em; }
+.playing-wave { display: inline-flex; align-items: center; gap: 0.12em; width: 1.1em; height: 1em; }
+.playing-wave i {
+  display: block; width: 0.18em; height: 0.8em; border-radius: 1em;
+  background: currentColor; transform: scaleY(0.4);
+  animation: playing-wave 1.2s ease-in-out;
+  animation-iteration-count: infinite;
+}
+.playing-wave i:nth-child(2) { animation-delay: -0.7s; }
+.playing-wave i:nth-child(3) { animation-delay: -0.35s; }
+.playing-wave i:nth-child(4) { animation-delay: -0.95s; }
+/* Same footprint as playback; a regular traveling pulse signals preparation. */
+.playing-wave[data-loading] i { animation-name: loading-wave; animation-duration: 1s; animation-delay: 0s; }
+.playing-wave[data-loading] i:nth-child(2) { animation-delay: 0.12s; }
+.playing-wave[data-loading] i:nth-child(3) { animation-delay: 0.24s; }
+.playing-wave[data-loading] i:nth-child(4) { animation-delay: 0.36s; }
+@keyframes loading-wave { 0%, 60%, 100% { transform: scaleY(0.35); opacity: 0.45; } 30% { transform: scaleY(0.85); opacity: 1; } }
+@keyframes playing-wave { 0%, 100% { transform: scaleY(0.35); } 50% { transform: scaleY(1); } }
+:root[data-motion="reduce"] .playing-wave i { animation: none; opacity: 1; }
+@media (prefers-reduced-motion: reduce) {
+  .playing-wave i, .playing-wave[data-loading] i { animation: none; opacity: 1; }
+  .playing-wave i:nth-child(2), .playing-wave i:nth-child(4) { transform: scaleY(0.8); }
+}
+
+/* Track Record: a story's progress segment filling while its card is up. */
+@keyframes record-fill { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+.genre-chip-scroll {
+  scrollbar-width: none;
+}
+
+.genre-chip-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+@property --genre-fade-start {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+
+@property --genre-fade-end {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+
+@keyframes genre-chip-fade {
+  0% { --genre-fade-start: 0px; --genre-fade-end: 12px; }
+  12% { --genre-fade-start: 12px; }
+  88% { --genre-fade-end: 12px; }
+  100% { --genre-fade-start: 12px; --genre-fade-end: 0px; }
+}
+
+@supports (animation-timeline: scroll(self inline)) {
+  .genre-chip-scroll {
+    mask-image: linear-gradient(to right, transparent, black var(--genre-fade-start), black calc(100% - var(--genre-fade-end)), transparent);
+    animation: genre-chip-fade 1ms linear both;
+    animation-timeline: scroll(self inline);
+  }
+}
+
+/* Queue rows. The list places each row with --y, so a reorder is a transform
+   transition. Corners are concentric with the artwork: outer = art + padding. */
+.queue-row {
+  /* Height matches ROW_REM in QueuePanel, which places rows by it. */
+  --art-radius: 10px; --pad: 0.5rem; --joined: 5px;
+  position: absolute; inset-inline: 0; top: 0; height: 3.75rem; padding: var(--pad);
+  border-radius: calc(var(--art-radius) + var(--pad));
+  transform: translate3d(0, var(--y), 0);
+  transition: transform 380ms cubic-bezier(0.2, 0.8, 0.2, 1), scale 200ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    rotate 200ms ease-out, background-color 200ms, opacity 200ms, box-shadow 200ms;
+}
+.queue-row[data-join-top] { border-top-left-radius: var(--joined); border-top-right-radius: var(--joined); }
+.queue-row[data-join-bottom] { border-bottom-left-radius: var(--joined); border-bottom-right-radius: var(--joined); }
+/* Lifted: follows the pointer (set every frame, so no transform transition). */
+.queue-row[data-dragging] {
+  z-index: 20; border-radius: calc(var(--art-radius) + var(--pad));
+  transform: translate3d(0, var(--drag-y, var(--y)), 0); rotate: var(--tilt, 0deg); scale: 1.035;
+  transition: scale 200ms cubic-bezier(0.2, 0.8, 0.2, 1), background-color 200ms, box-shadow 200ms;
+}
+.queue-row::after {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+  box-shadow: 0 0 0 2px var(--primary); opacity: 0;
+}
+.queue-row[data-landed]::after { animation: queue-landed 650ms cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+@keyframes queue-landed { from { opacity: 0.9; transform: scale(1); } to { opacity: 0; transform: scale(1.04); } }
+@media (prefers-reduced-motion: reduce) {
+  .queue-row { transition: background-color 200ms, opacity 200ms; }
+  .queue-row[data-dragging] { rotate: none; scale: none; }
+  .queue-row[data-landed]::after { animation: none; }
+}
+:root[data-motion="reduce"] .queue-row { transition: background-color 200ms, opacity 200ms; }
+:root[data-motion="reduce"] .queue-row[data-dragging] { rotate: none; scale: none; }
+:root[data-motion="reduce"] .queue-row[data-landed]::after { animation: none; }
+
+/* Search fields clear with their own icon button, never the browser's glyph. */
+input[type="search"]::-webkit-search-cancel-button { appearance: none; display: none; }
+
+/* Native scrollbars never take a gutter; <OverlayScrollbar> draws one thin
+   thumb over the scroller in use instead. */
+* { scrollbar-width: none; }
+*::-webkit-scrollbar { display: none; }
+.overlay-scrollbar {
+  position: fixed; top: 0; left: 0; z-index: 1000; width: 6px; border-radius: 9999px;
+  background: color-mix(in oklch, var(--foreground) 28%, transparent);
+  opacity: 0; pointer-events: none; touch-action: none;
+  transition: opacity 300ms ease, background-color 150ms ease, scale 150ms ease;
+}
+.overlay-scrollbar[data-visible] { opacity: 1; pointer-events: auto; transition-duration: 120ms, 150ms, 150ms; }
+.overlay-scrollbar:hover, .overlay-scrollbar[data-dragging] { background: color-mix(in oklch, var(--foreground) 45%, transparent); scale: 1.35 1; }
+@media (pointer: coarse) { .overlay-scrollbar { display: none; } }
+@media (prefers-reduced-motion: reduce) { .overlay-scrollbar { transition: none; } }
+:root[data-motion="reduce"] .overlay-scrollbar { transition: none; }
+
+/* A toast's close button sits inside it on the right, not floating on its corner. */
+[data-sonner-toaster] [data-sonner-toast][data-styled="true"]:has([data-close-button]) { padding-right: 2.75rem; }
+[data-sonner-toaster] [data-sonner-toast][data-styled="true"] [data-close-button] {
+  left: auto; right: 0.625rem; top: 50%; transform: translateY(-50%);
+  width: 1.5rem; height: 1.5rem; border: 0; background: transparent; color: inherit; opacity: 0.7;
+}
+[data-sonner-toaster] [data-sonner-toast][data-styled="true"] [data-close-button]:hover { opacity: 1; background: color-mix(in oklch, currentColor 14%, transparent); }

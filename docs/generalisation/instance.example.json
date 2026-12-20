@@ -1,0 +1,14 @@
+{
+  "settings": {
+    "instance.name": "Fair Play",
+    "instance.description": "The studio's shared speakers.",
+    "terms.room": "studio",
+    "instance.timezone": "Europe/Berlin",
+    "instance.locale": "de-DE",
+    "access.guests": true,
+    "access.publicRead": true,
+    "features.vibes": true,
+    "features.record": true
+  },
+  "admins": ["abc123def456ghi"]
+}

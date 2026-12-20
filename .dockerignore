@@ -1,0 +1,11 @@
+**/node_modules
+**/dist
+bin
+data
+prototypes
+.claude
+.git
+*.db
+*.env
+deploy
+docs

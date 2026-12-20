@@ -1,0 +1,15 @@
+services:
+  fairplay:
+    build: .
+    ports:
+      - "8787:8787"
+    volumes:
+      - fairplay-data:/data
+    environment:
+      TZ: Etc/UTC
+      # VOLUMIO_URL: http://volumio.local
+      # JUKEBOX_PUBLIC_ORIGIN: https://music.example.com
+    restart: unless-stopped
+
+volumes:
+  fairplay-data:

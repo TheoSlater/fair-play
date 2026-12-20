@@ -1,0 +1,860 @@
+{
+ "cards": [
+  {
+   "id": "cover",
+   "kind": "cover",
+   "chapter": "office",
+   "score": 1,
+   "data": {
+    "days": 27,
+    "from": "2026-11-11",
+    "to": "2026-12-07"
+   }
+  },
+  {
+   "id": "airtime",
+   "kind": "airtime",
+   "chapter": "office",
+   "score": 1,
+   "data": {
+    "artists": 634,
+    "days": 27,
+    "heard": 299507,
+    "people": 20,
+    "played": 302936,
+    "tracks": 1298
+   }
+  },
+  {
+   "id": "opener",
+   "kind": "opener",
+   "chapter": "office",
+   "score": 0.9,
+   "data": {
+    "at": 1794396215.15743,
+    "everFirst": true,
+    "origin": "request",
+    "person": "Alex",
+    "track": {
+     "art": "",
+     "artist": "Massive Attack",
+     "title": "Teardrop"
+    }
+   }
+  },
+  {
+   "id": "top-artist",
+   "kind": "top-artist",
+   "chapter": "music",
+   "score": 0.64,
+   "data": {
+    "art": "",
+    "name": "Tame Impala",
+    "plays": 77,
+    "runnersUp": [
+     {
+      "name": "The Midnight",
+      "plays": 56
+     },
+     {
+      "name": "M83",
+      "plays": 33
+     },
+     {
+      "name": "Fred again..",
+      "plays": 27
+     }
+    ],
+    "share": 0.059322033898305086
+   }
+  },
+  {
+   "id": "top-track",
+   "kind": "top-track",
+   "chapter": "music",
+   "score": 0.9,
+   "data": {
+    "plays": 6,
+    "requested": 6,
+    "runnersUp": [
+     {
+      "plays": 5,
+      "track": {
+       "art": "",
+       "artist": "Nicolas",
+       "title": "HIGH SPEED"
+      }
+     },
+     {
+      "plays": 5,
+      "track": {
+       "art": "",
+       "artist": "Nicolas",
+       "title": "WHEN THE LIGHTS GO DOWN"
+      }
+     },
+     {
+      "plays": 5,
+      "track": {
+       "art": "",
+       "artist": "Dj Cin\u00e9ma Quartier Latin",
+       "title": "Last Time"
+      }
+     }
+    ],
+    "track": {
+     "art": "",
+     "artist": "Tame Impala",
+     "title": "New Person, Same Old Mistakes"
+    }
+   }
+  },
+  {
+   "id": "top-albums",
+   "kind": "top-albums",
+   "chapter": "music",
+   "score": 0.35,
+   "data": {
+    "albums": [
+     {
+      "art": "",
+      "artist": "Tame Impala",
+      "plays": 28,
+      "title": "The Slow Rush"
+     },
+     {
+      "art": "",
+      "artist": "Tame Impala",
+      "plays": 25,
+      "title": "Currents"
+     },
+     {
+      "art": "",
+      "artist": "M83",
+      "plays": 23,
+      "title": "Hurry up, We're Dreaming"
+     },
+     {
+      "art": "",
+      "artist": "Tame Impala",
+      "plays": 19,
+      "title": "Deadbeat"
+     }
+    ]
+   }
+  },
+  {
+   "id": "genres",
+   "kind": "genres",
+   "chapter": "music",
+   "score": 0.6,
+   "data": {
+    "parts": [
+     {
+      "name": "Electronic",
+      "share": 0.14976525821596237
+     },
+     {
+      "name": "House",
+      "share": 0.06490610328638496
+     },
+     {
+      "name": "Rock",
+      "share": 0.0585680751173709
+     },
+     {
+      "name": "Indie Rock",
+      "share": 0.04448356807511738
+     },
+     {
+      "name": "Drum & Bass",
+      "share": 0.04366197183098592
+     },
+     {
+      "name": "Psychedelic Rock",
+      "share": 0.04178403755868546
+     },
+     {
+      "name": "Neo-Psychedelia",
+      "share": 0.03802816901408452
+     }
+    ],
+    "rest": 0.5588028169014085,
+    "tagged": 142
+   }
+  },
+  {
+   "id": "one-and-done",
+   "kind": "one-and-done",
+   "chapter": "music",
+   "score": 0.59,
+   "data": {
+    "artists": 633,
+    "once": 463
+   }
+  },
+  {
+   "id": "discoveries",
+   "kind": "discoveries",
+   "chapter": "music",
+   "score": 0.7,
+   "data": {
+    "count": 12,
+    "artists": 40,
+    "art": [],
+    "finders": [
+     {
+      "name": "Alex",
+      "count": 5
+     },
+     {
+      "name": "Pat",
+      "count": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "peak-hour",
+   "kind": "peak-hour",
+   "chapter": "clock",
+   "score": 0.57,
+   "data": {
+    "from": 8,
+    "hours": [
+     174,
+     166,
+     176,
+     216,
+     49,
+     95,
+     151,
+     175,
+     75,
+     21
+    ],
+    "peak": 11,
+    "peakPlays": 216,
+    "quiet": 12,
+    "quietPlays": 49,
+    "quietSlot": {
+     "hour": 11,
+     "plays": 0,
+     "weekday": 2
+    }
+   }
+  },
+  {
+   "id": "genre-clock",
+   "kind": "genre-clock",
+   "chapter": "clock",
+   "score": 0.78,
+   "data": {
+    "hours": [
+     {
+      "genre": "Drum & Bass",
+      "hour": 8,
+      "plays": 2
+     },
+     {
+      "genre": "House",
+      "hour": 9,
+      "plays": 2
+     },
+     {
+      "genre": "Electronic",
+      "hour": 10,
+      "plays": 4
+     },
+     {
+      "genre": "Psychedelic Rock",
+      "hour": 11,
+      "plays": 17
+     },
+     {
+      "genre": "Deep House",
+      "hour": 12,
+      "plays": 2
+     },
+     {
+      "genre": "Downtempo",
+      "hour": 13,
+      "plays": 8
+     },
+     {
+      "genre": "Electronic",
+      "hour": 14,
+      "plays": 14
+     },
+     {
+      "genre": "Electronic",
+      "hour": 15,
+      "plays": 5
+     },
+     {
+      "genre": "Electronic",
+      "hour": 16,
+      "plays": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "weekdays",
+   "kind": "weekdays",
+   "chapter": "clock",
+   "score": 0.85,
+   "data": {
+    "bottom": 1,
+    "counts": [
+     326,
+     198,
+     232,
+     220,
+     322,
+     0,
+     0
+    ],
+    "lift": 0.6464646464646464,
+    "top": 0,
+    "weekend": false
+   }
+  },
+  {
+   "id": "busiest-day",
+   "kind": "busiest-day",
+   "chapter": "clock",
+   "score": 0.5,
+   "data": {
+    "day": "2026-12-04",
+    "plays": 127,
+    "ratio": 1.6933333333333334,
+    "typical": 75
+   }
+  },
+  {
+   "id": "loudest",
+   "kind": "loudest",
+   "chapter": "clock",
+   "score": 0.2,
+   "data": {
+    "at": 1796653591.0472229,
+    "by": "Pat",
+    "requestedBy": "Pat",
+    "track": {
+     "art": "",
+     "artist": "Tame Impala",
+     "title": "My Old Ways"
+    },
+    "volume": 25
+   }
+  },
+  {
+   "id": "longest-run",
+   "kind": "longest-run",
+   "chapter": "clock",
+   "score": 0.6,
+   "data": {
+    "start": 1796378400,
+    "end": 1796398000,
+    "seconds": 19600,
+    "tracks": 71,
+    "timeline": [
+     {
+      "day": "2026-12-03",
+      "slots": "111111111111111111111111111111000000000000000000000000000000",
+      "run": false
+     },
+     {
+      "day": "2026-12-04",
+      "slots": "111111111111111111111111111111111111111111111000000000000000",
+      "run": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "finished",
+   "kind": "finished",
+   "chapter": "speakers",
+   "score": 0.69,
+   "data": {
+    "averageListen": 231,
+    "finished": 1284,
+    "plays": 1298,
+    "share": 0.9892141756548536
+   }
+  },
+  {
+   "id": "most-skipped",
+   "kind": "most-skipped",
+   "chapter": "speakers",
+   "score": 0.25,
+   "data": {
+    "share": 0.00539291217257319,
+    "skipper": {
+     "name": "Pat",
+     "skips": 7
+    },
+    "skips": 7
+   }
+  },
+  {
+   "id": "vibes",
+   "kind": "vibes",
+   "chapter": "speakers",
+   "score": 0.34,
+   "data": {
+    "curator": {
+     "name": "Pat",
+     "seconds": 10821
+    },
+    "seconds": 12595,
+    "share": 0.04205175770457531,
+    "vibes": [
+     {
+      "name": "Electronic",
+      "plays": 24,
+      "seconds": 4596
+     },
+     {
+      "name": "Downtempo",
+      "plays": 15,
+      "seconds": 3670
+     },
+     {
+      "name": "House",
+      "plays": 13,
+      "seconds": 2464
+     },
+     {
+      "name": "Soul",
+      "plays": 6,
+      "seconds": 1000
+     }
+    ]
+   }
+  },
+  {
+   "id": "origins",
+   "kind": "origins",
+   "chapter": "speakers",
+   "score": 0.3,
+   "data": {
+    "parts": [
+     {
+      "origin": "request",
+      "share": 0.957948242295425
+     },
+     {
+      "origin": "vibe",
+      "share": 0.04205175770457531
+     }
+    ]
+   }
+  },
+  {
+   "id": "takeovers",
+   "kind": "takeovers",
+   "chapter": "speakers",
+   "score": 0.5,
+   "data": {
+    "count": 4,
+    "seconds": 2400,
+    "weekday": 3
+   }
+  },
+  {
+   "id": "on-repeat",
+   "kind": "on-repeat",
+   "chapter": "speakers",
+   "score": 0.45,
+   "data": {
+    "days": 3,
+    "from": "2026-11-16",
+    "to": "2026-11-18",
+    "track": {
+     "art": "",
+     "artist": "okinsirroc",
+     "title": "DJ Houseplants - All Those Nights.opus"
+    }
+   }
+  },
+  {
+   "id": "comeback",
+   "kind": "comeback",
+   "chapter": "speakers",
+   "score": 0.53,
+   "data": {
+    "at": 1796660275.1014032,
+    "days": 20,
+    "everFirst": false,
+    "track": {
+     "art": "",
+     "artist": "veggi",
+     "title": "THINKING"
+    }
+   }
+  },
+  {
+   "id": "most-liked",
+   "kind": "most-liked",
+   "chapter": "speakers",
+   "score": 0.75,
+   "data": {
+    "likes": 4,
+    "runnersUp": [
+     {
+      "likes": 3,
+      "track": {
+       "art": "",
+       "artist": "Benny Benassi",
+       "title": "Cinema (Skrillex Remix) (feat. Gary Go) (LUCA LUSH Flip)"
+      }
+     },
+     {
+      "likes": 3,
+      "track": {
+       "art": "",
+       "artist": "DJ Zinc",
+       "title": "Gammy Elbow"
+      }
+     }
+    ],
+    "total": 99,
+    "track": {
+     "art": "",
+     "artist": "Fred again..",
+     "title": "Victory Lap"
+    }
+   }
+  },
+  {
+   "id": "sources",
+   "kind": "sources",
+   "chapter": "speakers",
+   "score": 0.51,
+   "data": {
+    "failed": 78,
+    "failedMost": {
+     "count": 56,
+     "service": "tidal"
+    },
+    "parts": [
+     {
+      "service": "tidal",
+      "share": 0.5254237288135594
+     },
+     {
+      "service": "ytmusic",
+      "share": 0.4291217257318952
+     },
+     {
+      "service": "spop",
+      "share": 0.04391371340523883
+     },
+     {
+      "service": "merge-conflict",
+      "share": 0.0015408320493066256
+     }
+    ]
+   }
+  },
+  {
+   "id": "library",
+   "kind": "library",
+   "chapter": "speakers",
+   "score": 0.65,
+   "data": {
+    "added": 316,
+    "before": 2,
+    "series": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     206,
+     206,
+     206,
+     318
+    ],
+    "size": 318,
+    "topAdder": {
+     "count": 297,
+     "name": "Pat"
+    }
+   }
+  },
+  {
+   "id": "listeners",
+   "kind": "listeners",
+   "chapter": "people",
+   "score": 0.8,
+   "data": {
+    "listeners": [
+     {
+      "artists": 279,
+      "kind": "explorer",
+      "name": "Sam",
+      "requests": 450
+     },
+     {
+      "artist": "UN-CUT",
+      "kind": "devotee",
+      "name": "Jo",
+      "officePlays": 11,
+      "plays": 11
+     },
+     {
+      "artist": "Tame Impala",
+      "kind": "specialist",
+      "name": "Pat",
+      "plays": 75
+     }
+    ]
+   }
+  },
+  {
+   "id": "crowd-pleaser",
+   "kind": "crowd-pleaser",
+   "chapter": "people",
+   "score": 0.81,
+   "data": {
+    "art": [
+     "",
+     "",
+     "",
+     ""
+    ],
+    "likes": 17,
+    "name": "Kit",
+    "rate": 0.4146341463414634,
+    "requests": 41,
+    "track": {
+     "art": "",
+     "artist": "Fred again..",
+     "title": "Victory Lap"
+    }
+   }
+  },
+  {
+   "id": "trendsetter",
+   "kind": "trendsetter",
+   "chapter": "people",
+   "score": 0.69,
+   "data": {
+    "art": "",
+    "artist": "Radiohead",
+    "at": 1795106494.1392095,
+    "followers": [
+     {
+      "at": 1796029008.0724695,
+      "name": "Max"
+     },
+     {
+      "at": 1796308969.982014,
+      "name": "Pat"
+     }
+    ],
+    "name": "Sam"
+   }
+  },
+  {
+   "id": "twins",
+   "kind": "twins",
+   "chapter": "people",
+   "score": 0.83,
+   "data": {
+    "a": "Sam",
+    "apart": {
+     "a": "Max",
+     "b": "Kit"
+    },
+    "artists": [
+     "Neil Young",
+     "Fatboy Slim",
+     "Faithless"
+    ],
+    "b": "Robin",
+    "overlap": 0.42857142857142855,
+    "shared": 3
+   }
+  },
+  {
+   "id": "coincidences",
+   "kind": "coincidences",
+   "chapter": "people",
+   "score": 0.7,
+   "data": {
+    "items": [
+     {
+      "kind": "jinx",
+      "a": "Alex",
+      "b": "Pat",
+      "minutes": 4,
+      "at": 1796378400,
+      "track": {
+       "title": "Teardrop",
+       "artist": "Massive Attack",
+       "art": ""
+      }
+     },
+     {
+      "kind": "relay",
+      "artist": "M83",
+      "people": [
+       "Sam",
+       "Jo",
+       "Kit"
+      ],
+      "at": 1796378400,
+      "art": ""
+     },
+     {
+      "kind": "echo",
+      "at": 1796378400,
+      "track": {
+       "title": "Midnight City",
+       "artist": "M83",
+       "art": ""
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "badges",
+   "kind": "badges",
+   "chapter": "people",
+   "score": 0.75,
+   "data": {
+    "badges": [
+     {
+      "badge": "early-bird",
+      "count": 6,
+      "name": "Max"
+     },
+     {
+      "badge": "closing-time",
+      "count": 7,
+      "name": "Sam"
+     },
+     {
+      "badge": "skip-happy",
+      "count": 7,
+      "name": "Pat"
+     },
+     {
+      "badge": "vibe-curator",
+      "name": "Pat",
+      "seconds": 10821
+     },
+     {
+      "badge": "volume-dj",
+      "count": 7,
+      "name": "Pat"
+     },
+     {
+      "badge": "big-heart",
+      "count": 19,
+      "name": "Pat"
+     }
+    ]
+   }
+  },
+  {
+   "id": "you",
+   "kind": "you",
+   "chapter": "you",
+   "score": 0.9,
+   "data": {
+    "ahead": "Sam",
+    "heard": 90998,
+    "name": "Pat",
+    "of": 20,
+    "rank": 2,
+    "requests": 390,
+    "share": 0.3038258525423939
+   }
+  },
+  {
+   "id": "you-tops",
+   "kind": "you-tops",
+   "chapter": "you",
+   "score": 0.8,
+   "data": {
+    "artists": 142,
+    "likesGiven": 53,
+    "name": "Pat",
+    "skipped": 0.002564102564102564,
+    "topArtist": {
+     "art": "",
+     "name": "Tame Impala",
+     "plays": 75
+    },
+    "topGenre": "Psychedelic Rock",
+    "topTrack": {
+     "plays": 6,
+     "track": {
+      "art": "",
+      "artist": "Tame Impala",
+      "title": "New Person, Same Old Mistakes"
+     }
+    },
+    "twin": {
+     "name": "Ash",
+     "overlap": 0.25
+    }
+   }
+  },
+  {
+   "id": "wrap",
+   "kind": "wrap",
+   "chapter": "wrap",
+   "score": 1,
+   "data": {
+    "busiestDay": "2026-12-04",
+    "days": 27,
+    "finished": 0.9892141756548536,
+    "from": "2026-11-11",
+    "heard": 299507,
+    "to": "2026-12-07",
+    "topArtist": "Tame Impala",
+    "topVibe": "Electronic",
+    "tracks": 1298
+   }
+  }
+ ],
+ "chapters": [
+  "office",
+  "music",
+  "clock",
+  "speakers",
+  "people",
+  "you",
+  "wrap"
+ ],
+ "days": 27,
+ "from": "2026-11-11",
+ "seed": 2045246032,
+ "to": "2026-12-07"
+}
